@@ -1,0 +1,13 @@
+---
+layout: site
+---
+<article class="post">
+ <header class="page-head">
+  <h1>{{ page.title }}</h1>
+  <div class="meta">{{ page.date | date: "%B %-d, %Y" }}</div>
+ </header>
+ <div class="content">
+{{ content }}
+ </div>
+ <p style="margin-top:40px"><a class="btn sm" href="{{ '/blog/' | relative_url }}">all posts</a></p>
+</article>

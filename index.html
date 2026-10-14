@@ -1,22 +1,136 @@
 ---
-layout: default
-title: Arushi Rai
+layout: null
 ---
-<div class="blurb">
-	<h1>Hi there, I'm Arushi Rai!</h1>
-	<img style="border-radius: 50%;   margin: 0 auto; vertical-align: middle; width: 100px; height: 140px;" src="IMG_2952.jpg">
-	<p> I am a PhD student at the University of Pittsburgh since Fall 2021, where I am advised by Dr. Adriana Kovashka. My research is at the intersection of computer vision and language. I am currently working on video understanding and weakly-supervised object detection from noisy captions. </p>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arushi Rai</title>
+<meta name="description" content="Arushi Rai — Research Scientist at Meta. LLM agents for recommender systems, efficient multimodal LLMs, video-LLMs, and vision-language learning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chewy&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+<nav><div class="in"><b>Arushi Rai</b><span class="lk"><a class="btn sm" href="#news">news</a><a class="btn sm" href="#research">research</a><a class="btn sm" href="{{ '/blog/' | relative_url }}">blog</a><a class="btn sm" href="cv.pdf">cv</a></span></div></nav>
+<main class="wrap">
 
-	<h2>Publications</h2>
-	<p style="font-size: 14px;">
-	<strong>VEIL: Vetting Extracted Image Labels from In-the-Wild Captions for Weakly-Supervised Object Detection.</strong> Arushi Rai and Adriana Kovashka. To appear at The 18th Conference of the European Chapter
-of the Association for Computational Linguistics (EACL), March 2024.
-	<a href="https://arxiv.org/pdf/2303.09608.pdf">[pdf]</a>
-	</p>
-	<p style="font-size: 14px;">
-	<strong>Improving language-supervised object detection with linguistic structure analysis.</strong> Arushi Rai and Adriana Kovashka. Workshop on Open-Domain Reasoning Under Multi-Modal Settings (O-DRUM), held in conjunction with the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), June 2023.
-	<a href="https://openaccess.thecvf.com/content/CVPR2023W/O-DRUM/html/Rai_Improving_Language-Supervised_Object_Detection_With_Linguistic_Structure_Analysis_CVPRW_2023_paper.html">[pdf]</a>
-	</p>
+<section class="hero">
+ <figure class="photo"><img src="assets/img/profile.jpg" alt="Photo of Arushi Rai with object-detector style boxes: arushi 0.99, sunglasses, people and a dog in the background" width="900" height="861"><figcaption>detections @ IoU 0.5</figcaption></figure>
+ <div>
+  <h1>Arushi Rai</h1>
+  <div class="role">Research Scientist · Meta</div>
+  <p>I'm a Research Scientist at Meta, where I joined the recommendation systems team this year. I work on <b>self-improving AI agents for recommender systems</b> and on making <b>multimodal LLMs and embedding models faster at inference</b>, through speculative decoding and related techniques.</p>
+  <p>I'm finishing my PhD in Computer Science at the University of Pittsburgh with <a href="https://people.cs.pitt.edu/~kovashka/">Adriana Kovashka</a>, and I defend on November 13. My PhD work used language to improve video understanding, especially for sports coaching. I also worked on aligning LLMs at test time during an internship at Meta, and on teaching object detectors from noisy captions. Not many people get to be on the forefront of an emerging technology, and I'm grateful for all of it — the thrill and even the overwhelm.</p>
+  <p>I'm an optimist about AI. The future I want is one where it takes friction out of people's lives, so we have more room for our own goals and creativity. I also feel the uncertainty of this moment. I'm starting a blog to think through both and other AI topics, so stay tuned.</p>
+  <p>I'm always happy to hear from people, whether you have something interesting to talk about or want to collaborate. Feel free to reach out at arr159 [AT] pitt [DOT] edu.</p>
+  <div class="pills">
+   <a class="btn" href="https://scholar.google.com/citations?user=VcU4TUAAAAAJ&amp;hl=en">scholar</a><a class="btn" href="https://github.com/arushirai1">github</a><a class="btn" href="https://www.linkedin.com/in/arushi-r-568887b3">linkedin</a><a class="btn" href="cv.pdf">cv</a><a class="btn" href="mailto:arushirai1999@gmail.com">email</a>
+  </div>
+ </div>
+</section>
 
-	
-</div><!-- /.blurb -->
+<h2 id="news">News</h2>
+<ul class="news">
+ <li><span class="d">Nov 2026</span><span>PhD defense at the University of Pittsburgh (Nov 13).</span></li>
+ <li><span class="d">Sep 2026</span><span>Presented <i>Learning Consistent Temporal Grounding between Related Tasks in Sports Coaching</i> as a poster at <b>ECCV 2026</b>.</span></li>
+ <li><span class="d">Jul 2026</span><span><i>TARo: Token-level Adaptive Routing for LLM Test-time Alignment</i>, from my Meta internship, published in <b>Findings of ACL 2026</b>.</span></li>
+ <li><span class="d">Apr 2026</span><span>Joined <b>Meta</b> as a Research Scientist.</span></li>
+ <li><span class="d">Mar 2026</span><span>Presented <i>Generalizing Sports Feedback Generation by Watching Competitions and Reading Books: A Rock Climbing Case Study</i> as a poster at <b>WACV 2026</b>.</span></li>
+ <li><span class="d">Mar 2025</span><span>Presented <i>Rubric-Constrained Figure Skating Scoring</i> as a poster at <b>WACV 2025</b> and as an oral at the <a href="https://openaccess.thecvf.com/WACV2025_workshops/CV4WS">3rd Workshop on Computer Vision for Winter Sports</a> (CV4WS). Also <a href="https://www.rsipvision.com/WACV2025-Monday/13/">featured in WACV Daily</a>.</span></li>
+</ul>
+
+<h2 id="research">Research</h2>
+<div class="grid">
+
+ <article class="card">
+  <div class="fig" role="img" aria-label="Generation and verification tasks attending to the same keyframes" style="background-image:url(assets/img/eccv26.jpg)"></div>
+  <div class="body"><span class="venue">ECCV 2026</span>
+   <h3>Learning Consistent Temporal Grounding between Related Tasks in Sports Coaching</h3>
+   <div class="au"><b>Arushi Rai</b>, Adriana Kovashka</div>
+   <p>Video-LLMs often attend to the wrong frames. Related tasks — generating feedback and verifying it — must look at the same moments, so we enforce self-consistency between their visual attention, improving grounding without frame-level labels (+14.1% on FitnessQA over SFT).</p>
+   <div class="links"><a class="btn sm" href="https://link.springer.com/chapter/10.1007/978-3-032-37211-6_21">paper</a><a class="btn sm" href="https://arxiv.org/abs/2603.18453">arxiv</a></div>
+  </div>
+ </article>
+
+ <article class="card">
+  <div class="fig" role="img" aria-label="TARo performance versus reward weight on MATH500 and AlpacaEval" style="background-image:url(assets/img/taro.jpg)"></div>
+  <div class="body"><span class="venue">Findings of ACL 2026</span>
+   <h3>TARo: Token-level Adaptive Routing for LLM Test-time Alignment</h3>
+   <div class="au"><b>Arushi Rai</b>, Qiang Zhang, Hanqing Zeng, Yunkai Zhang, Dipesh Tamboli, Xiangjun Fan, Zhuokai Zhao, Lizhu Zhang</div>
+   <p>A learnable token-level router decides how much a step-wise reasoning reward model should guide a frozen LLM at each decoding step — up to +22.4% reasoning over the base model, and it transfers from small to large backbones without retraining.</p>
+   <div class="links"><a class="btn sm" href="https://aclanthology.org/2026.findings-acl.50/">paper</a></div>
+  </div>
+ </article>
+
+ <article class="card">
+  <div class="fig" role="img" aria-label="Using source-domain feedback plus web videos and coaching books for a new sport" style="background-image:url(assets/img/wacv26.jpg)"></div>
+  <div class="body"><span class="venue">WACV 2026</span>
+   <h3>Generalizing Sports Feedback Generation by Watching Competitions and Reading Books: A Rock Climbing Case Study</h3>
+   <div class="au"><b>Arushi Rai</b>, Adriana Kovashka</div>
+   <p>Video-LLMs struggle to coach sports they weren't finetuned on. We use freely available competition videos and coaching manuals for the new sport, and propose specificity and actionability metrics for judging feedback quality.</p>
+   <div class="links"><a class="btn sm" href="https://openaccess.thecvf.com/content/WACV2026/html/Rai_Generalizing_Sports_Feedback_Generation_by_Watching_Competitions_and_Reading_Books_WACV_2026_paper.html">paper</a></div>
+  </div>
+ </article>
+
+ <article class="card">
+  <div class="fig" role="img" aria-label="Rubric-constrained scoring pipeline for figure skating" style="background-image:url(assets/img/rcs.jpg)"></div>
+  <div class="body"><span class="venue">WACV 2025</span>
+   <h3>Rubric-Constrained Figure Skating Scoring</h3>
+   <div class="au"><b>Arushi Rai</b>, Adriana Kovashka</div>
+   <p>Scores figure skating the way judges do: separating quality from difficulty and grounding each element's grade of execution in the official rubric, for interpretable and explainable scores.</p>
+   <div class="links"><a class="btn sm" href="https://openaccess.thecvf.com/content/WACV2025/papers/Rai_Rubric-Constrained_Figure_Skating_Scoring_WACV_2025_paper.pdf">paper</a><a class="btn sm" href="rcs-project.html">project</a><a class="btn sm" href="https://github.com/arushirai1/Rubric-Constrained-FS-Scoring">code</a></div>
+  </div>
+ </article>
+
+ <article class="card">
+  <div class="fig" role="img" aria-label="Affordance grounding with auxiliary knowledge from LLMs and VLMs" style="background-image:url(assets/img/aff.jpg)"></div>
+  <div class="body"><span class="venue">CVPR 2024 Workshop (MMFM)</span>
+   <h3>Strategies to Leverage Foundational Model Knowledge in Object Affordance Grounding</h3>
+   <div class="au"><b>Arushi Rai</b>*, Kyle Buettner*, Adriana Kovashka &nbsp;<span>(*equal contribution)</span></div>
+   <p>LLMs and VLMs know which object parts and attributes enable an action. We use that knowledge to reduce noise in weakly supervised affordance grounding, via a spatial consistency loss and heatmap aggregation.</p>
+   <div class="links"><a class="btn sm" href="https://openaccess.thecvf.com/content/CVPR2024W/MMFM/html/Rai_Strategies_to_Leverage_Foundational_Model_Knowledge_in_Object_Affordance_Grounding_CVPRW_2024_paper.html">paper</a></div>
+  </div>
+ </article>
+
+ <article class="card">
+  <div class="fig" role="img" aria-label="Examples of noisy labels extracted from in-the-wild captions" style="background-image:url(assets/img/veil.jpg)"></div>
+  <div class="body"><span class="venue">EACL 2024</span>
+   <h3>VEIL: Vetting Extracted Image Labels from In-the-Wild Captions for Weakly-Supervised Object Detection</h3>
+   <div class="au"><b>Arushi Rai</b>, Adriana Kovashka</div>
+   <p>Labels pulled from web captions are often wrong. VEIL learns to vet whether an extracted label is actually in the image, improving weakly supervised detection by 30% (31.2 → 40.5 mAP on PASCAL VOC).</p>
+   <div class="links"><a class="btn sm" href="https://aclanthology.org/2024.eacl-long.98/">paper</a></div>
+  </div>
+ </article>
+
+ <article class="card">
+  <div class="fig" role="img" aria-label="Narrative versus descriptive captions" style="background-image:url(assets/img/cvprw23.jpg)"></div>
+  <div class="body"><span class="venue">CVPR 2023 Workshop (O-DRUM)</span>
+   <h3>Improving Language-Supervised Object Detection with Linguistic Structure Analysis</h3>
+   <div class="au"><b>Arushi Rai</b>, Adriana Kovashka</div>
+   <p>In-the-wild captions are often narrative rather than descriptive. We classify caption style with linguistic features and filter labels by verb proximity to get cleaner supervision for weakly supervised detection.</p>
+   <div class="links"><a class="btn sm" href="https://openaccess.thecvf.com/content/CVPR2023W/O-DRUM/html/Rai_Improving_Language-Supervised_Object_Detection_With_Linguistic_Structure_Analysis_CVPRW_2023_paper.html">paper</a></div>
+  </div>
+ </article>
+
+</div>
+
+
+<h2 id="blog">Blog</h2>
+{% if site.posts.size > 0 %}
+<ul class="posts">
+{% for post in site.posts limit:3 %}
+ <li><span class="d">{{ post.date | date: "%b %Y" }}</span><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if post.excerpt %}<p class="ex">{{ post.excerpt | strip_html | truncatewords: 30 }}</p>{% endif %}</li>
+{% endfor %}
+</ul>
+<p style="margin-top:16px"><a class="btn sm" href="{{ '/blog/' | relative_url }}">all posts</a></p>
+{% else %}
+<div class="blog-note"><p>Notes on my research and things I'm learning along the way. The first post is on its way.</p><a class="btn sm" href="{{ '/blog/' | relative_url }}">visit the blog</a></div>
+{% endif %}
+
+<footer><span>Design inspired by <a href="https://rowanzellers.com/">Rowan Zellers' website</a>.</span><span>Last updated November 2026</span></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,17 @@
+---
+layout: site
+title: Blog
+---
+<header class="page-head">
+ <h1>Blog</h1>
+ <p style="color:var(--body);margin:0 0 24px">Notes on my research and things I'm learning along the way.</p>
+</header>
+{% if site.posts.size > 0 %}
+<ul class="posts">
+{% for post in site.posts %}
+ <li><span class="d">{{ post.date | date: "%b %-d, %Y" }}</span><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if post.excerpt %}<p class="ex">{{ post.excerpt | strip_html | truncatewords: 40 }}</p>{% endif %}</li>
+{% endfor %}
+</ul>
+{% else %}
+<div class="empty"><p class="big">No posts yet</p><p style="margin:0">The first one is on its way. Check back soon.</p></div>
+{% endif %}

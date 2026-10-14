@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} · {% endif %}Arushi Rai</title>
+{% if page.excerpt %}<meta name="description" content="{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}">{% endif %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chewy&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+<nav><div class="in"><b><a href="{{ '/' | relative_url }}" style="color:inherit;text-decoration:none">Arushi Rai</a></b><span class="lk"><a class="btn sm" href="{{ '/#research' | relative_url }}">research</a><a class="btn sm" href="{{ '/blog/' | relative_url }}">blog</a><a class="btn sm" href="{{ '/cv.pdf' | relative_url }}">cv</a></span></div></nav>
+<main class="wrap">
+{{ content }}
+<footer><span>Design inspired by <a href="https://rowanzellers.com/">Rowan Zellers' website</a>.</span><span>Last updated {{ site.time | date: "%B %Y" }}</span></footer>
+</main>
+</body>
+</html>
