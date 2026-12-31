@@ -49,22 +49,3 @@ footer{margin:56px 0 0;padding:20px 0 40px;border-top:2px dashed var(--line);col
  .btn{font-size:16px}
 }
 @media (max-width:440px){nav .lk a:nth-child(-n+2){display:none}}
-.blog-note{background:var(--card);border:2px dashed var(--tan2);padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-.blog-note p{margin:0;color:var(--body);min-width:0;flex:1 1 320px}
-.posts{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.posts li{background:var(--card);border:2px solid var(--edge);box-shadow:4px 4px 0 var(--shadow);padding:14px 18px;display:grid;grid-template-columns:110px 1fr;gap:12px;align-items:baseline}
-.posts .d{color:var(--rust);font-weight:800;font-variant-numeric:tabular-nums;font-size:14px}
-.posts a{font-weight:800;color:var(--ink);text-decoration:none}.posts a:hover{text-decoration:underline}
-.posts .ex{grid-column:2;color:var(--body);font-size:14.5px;margin:0}
-.page-head{padding:44px 0 4px}
-.empty{background:var(--card);border:2px dashed var(--tan2);padding:28px 22px;text-align:center;color:var(--body)}
-.empty .big{font-family:Chewy,"Comic Sans MS",cursive;font-size:28px;color:var(--ink);margin:0 0 6px}
-.post{max-width:720px;margin:0 auto}
-.post .meta{color:var(--mute);font-weight:700;margin:-4px 0 24px}
-.post .content{color:var(--body);font-size:17px;line-height:1.75}
-.post .content h2{font-size:28px;margin:36px 0 10px}
-.post .content img{max-width:100%;height:auto;border:2px solid var(--edge)}
-.post .content pre{background:var(--card);border:1.5px solid var(--line);padding:14px;overflow-x:auto;font-size:14px}
-.post .content code{font-size:.92em}
-.post .content blockquote{margin:0;padding:4px 18px;border-left:5px solid var(--tan2);color:var(--mute)}
-@media (max-width:760px){.posts li{grid-template-columns:1fr;gap:2px}.posts .ex{grid-column:1}}
